@@ -1,0 +1,16 @@
+body{
+	padding:0;
+	margin:0;
+}
+
+#canv{
+	border-width: 5px;
+	border-color: "black";
+	border-style: solid;
+	float: left;
+}
+
+.canvHolder {
+	display: grid;
+	place-items: center;
+}
